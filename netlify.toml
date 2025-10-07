@@ -1,0 +1,13 @@
+[build]
+  command = "echo 'No build step'"
+  publish = "."
+
+[[redirects]]
+  from = "/.netlify/functions/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/ssrf-proxy"
+  status = 200
